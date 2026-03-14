@@ -1,0 +1,7 @@
+{
+  "name": "V-OS Cognitive Elastic",
+  "description": "Industrial visual inspection platform with wireless trigger logic and cognitive edge processing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
